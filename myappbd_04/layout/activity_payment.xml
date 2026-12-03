@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Instruksi Pembayaran UMKM"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvOrderInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Order ID: #000\nAtas Nama: -"
+        android:textSize="15sp"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:id="@+id/tvNominalBayar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rp 0"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#008000"
+        android:layout_marginBottom="16dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#EFEFEF"
+        android:padding="16dp"
+        android:layout_marginBottom="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PILIHAN PEMBAYARAN:"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvMetodeBayar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Transfer Bank Mandiri / BCA\nNo Rekening: 137-00-1234567-8\na.n. Toko UMKM Digital"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvStatusSaatIni"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Status: PENDING"
+            android:textColor="#D32F2F"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnSimulasiBayar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Simulasi Bayar Sekarang (Lunas)"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnBatalBayar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Kembali / Batalkan"
+        android:backgroundTint="#757575" />
+
+</LinearLayout>

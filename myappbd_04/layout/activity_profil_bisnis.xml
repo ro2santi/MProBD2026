@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6F9"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Profil Bisnis UMKM"
+            android:textColor="#1E293B"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvSubJudulProfil"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Informasi resmi toko dan kontak layanan pelanggan"
+            android:textSize="13sp"
+            android:textColor="#64748B"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Kartu Informasi Toko (Tampil untuk Semua Role) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:elevation="2dp"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/tvPreviewNamaToko"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Memuat Nama Toko..."
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textColor="#1B5E20" />
+
+            <TextView
+                android:id="@+id/tvPreviewDeskripsi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-"
+                android:textColor="#334155"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E2E8F0"
+                android:layout_marginVertical="12dp" />
+
+            <TextView
+                android:id="@+id/tvPreviewInfoKontak"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Alamat: -\nWhatsApp: -\nJam Operasional: -"
+                android:textColor="#475569"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Tombol Chat Toko (Hanya untuk Pelanggan Publik / Member) -->
+        <Button
+            android:id="@+id/btnHubungiWaToko"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:backgroundTint="#10B981"
+            android:text="Chat WhatsApp Toko"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Wadah Form Edit Profil (KHUSUS OWNER, Tersembunyi untuk Role Lain) -->
+        <LinearLayout
+            android:id="@+id/layoutFormEditProfil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Edit Informasi Profil (Owner)"
+                android:textColor="#1E293B"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nama Usaha / Toko"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etNamaToko"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Masukkan nama toko UMKM"
+                android:inputType="textCapWords"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Deskripsi Singkat Usaha"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etDeskripsiToko"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Jelaskan produk unggulan usaha Anda"
+                android:inputType="textMultiLine"
+                android:minLines="2"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Alamat Lengkap Toko"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etAlamatToko"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Alamat operasional / lokasi pickup"
+                android:inputType="textPostalAddress"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nomor WhatsApp Admin (Format: 628xxx)"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etNoWhatsapp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Contoh: 6281234567890"
+                android:inputType="phone"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Jam Operasional"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etJamOperasional"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Contoh: 08:00 - 21:00 WIB"
+                android:inputType="text"
+                android:layout_marginBottom="16dp" />
+
+            <Button
+                android:id="@+id/btnSimpanProfil"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:backgroundTint="#2563EB"
+                android:text="Simpan Perubahan Profil"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
