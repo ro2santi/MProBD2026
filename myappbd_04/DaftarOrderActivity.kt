@@ -21,8 +21,8 @@ class DaftarOrderActivity : AppCompatActivity() {
 
     private lateinit var rvOrders: RecyclerView
     private val listOrders = mutableListOf<OrderModel>()
-    private val supabaseUrl = "https://nmbkjnioekebismrxdyp.supabase.co/rest/v1/orders"
-    private val supabaseApiKey = "sb_publishable_w4oHKA-8X2c8Waj2GkPRcA_Aqd68Ttj"
+    private val supabaseUrl = "https://kode_masing2.supabase.co/rest/v1/orders"
+    private val supabaseApiKey = "sb_publishable_kode_masing2"
     private val client = OkHttpClient()
     private val gson = Gson()
     private var isAdmin = false
